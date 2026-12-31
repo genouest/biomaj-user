@@ -1,6 +1,3 @@
-from nose.tools import *
-from nose.plugins.attrib import attr
-
 import json
 import shutil
 import os
@@ -130,7 +127,6 @@ class MockLdapConn(object):
     pass
 
 
-@attr('user')
 class TestUser(unittest.TestCase):
   """
   Test user management
